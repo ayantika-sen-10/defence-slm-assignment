@@ -1,4 +1,0 @@
-torch
-transformers==4.51.3
-peft==0.15.2
-# Install bitsandbytes separately only when using supported CUDA 4-bit inference.
