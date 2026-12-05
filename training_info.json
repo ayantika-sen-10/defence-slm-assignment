@@ -1,0 +1,112 @@
+{
+  "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "base_model_revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "train_sha256": "c909c844dcbd37623b2119fb8d05093b8323e5d06db9b56e7deafe203c011a0c",
+  "training_examples": 48,
+  "held_out_count_for_split_check": 100,
+  "held_out_examples_used_for_training": 0,
+  "quantization": "4-bit NF4 with LoRA adapter",
+  "training_compute_dtype": "float32",
+  "epochs": 1,
+  "seed": 42,
+  "gpu_name": "Tesla T4",
+  "peak_pytorch_allocated_gib": 2.713,
+  "peak_pytorch_reserved_gib": 4.824,
+  "loss_history": [
+    {
+      "loss": 2.1171,
+      "grad_norm": 6.233915328979492,
+      "learning_rate": 0.0002,
+      "epoch": 0.08333333333333333,
+      "step": 1
+    },
+    {
+      "loss": 0.7843,
+      "grad_norm": 2.0516207218170166,
+      "learning_rate": 0.00018333333333333334,
+      "epoch": 0.16666666666666666,
+      "step": 2
+    },
+    {
+      "loss": 2.0545,
+      "grad_norm": 6.770001411437988,
+      "learning_rate": 0.0001666666666666667,
+      "epoch": 0.25,
+      "step": 3
+    },
+    {
+      "loss": 2.2421,
+      "grad_norm": 6.853424549102783,
+      "learning_rate": 0.00015000000000000001,
+      "epoch": 0.3333333333333333,
+      "step": 4
+    },
+    {
+      "loss": 0.8884,
+      "grad_norm": 1.986136555671692,
+      "learning_rate": 0.00013333333333333334,
+      "epoch": 0.4166666666666667,
+      "step": 5
+    },
+    {
+      "loss": 1.7412,
+      "grad_norm": 3.754967451095581,
+      "learning_rate": 0.00011666666666666668,
+      "epoch": 0.5,
+      "step": 6
+    },
+    {
+      "loss": 1.8838,
+      "grad_norm": 4.359621047973633,
+      "learning_rate": 0.0001,
+      "epoch": 0.5833333333333334,
+      "step": 7
+    },
+    {
+      "loss": 1.3607,
+      "grad_norm": 4.1869049072265625,
+      "learning_rate": 8.333333333333334e-05,
+      "epoch": 0.6666666666666666,
+      "step": 8
+    },
+    {
+      "loss": 1.2829,
+      "grad_norm": 3.763436794281006,
+      "learning_rate": 6.666666666666667e-05,
+      "epoch": 0.75,
+      "step": 9
+    },
+    {
+      "loss": 2.0103,
+      "grad_norm": 3.8670732975006104,
+      "learning_rate": 5e-05,
+      "epoch": 0.8333333333333334,
+      "step": 10
+    },
+    {
+      "loss": 2.4024,
+      "grad_norm": 6.2833380699157715,
+      "learning_rate": 3.3333333333333335e-05,
+      "epoch": 0.9166666666666666,
+      "step": 11
+    },
+    {
+      "loss": 2.5344,
+      "grad_norm": 6.0319390296936035,
+      "learning_rate": 1.6666666666666667e-05,
+      "epoch": 1.0,
+      "step": 12
+    },
+    {
+      "train_runtime": 23.6706,
+      "train_samples_per_second": 2.028,
+      "train_steps_per_second": 0.507,
+      "total_flos": 16910086254336.0,
+      "train_loss": 1.7751679768164952,
+      "epoch": 1.0,
+      "step": 12
+    }
+  ],
+  "non_finite_metrics": [],
+  "limitations": "Adapter only. Memory numbers are not total GPU memory. No safety or held-out evaluation was run."
+}
